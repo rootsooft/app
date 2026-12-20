@@ -1,0 +1,240 @@
+{
+  "config_version": 1,
+  "updated_at": "2026-12-20T00:00:00Z",
+  "app": {
+    "name": "KIDS STREAM",
+    "maintenance_mode": false,
+    "minimum_supported_version": 1,
+    "config_refresh_minutes": 60
+  },
+  "endpoints": {
+    "online_catalog": "https://rootsooft.github.io/app/raw4/videos.json",
+    "ads_config": "https://rootsooft.github.io/app/raw4/ads-config.json"
+  },
+  "sections": {
+    "home": {
+      "enabled": true,
+      "show_empty_categories": false,
+      "category_ids": [
+        "learning",
+        "games",
+        "science",
+        "stories",
+        "music",
+        "creativity",
+        "sports",
+        "cartoons",
+        "discover"
+      ]
+    },
+    "online": {
+      "enabled": true,
+      "show_empty_categories": false,
+      "category_ids": [
+        "entertainment",
+        "cartoons",
+        "music",
+        "learning",
+        "stories",
+        "science",
+        "sports",
+        "games",
+        "creativity"
+      ]
+    },
+    "offline": {
+      "enabled": true,
+      "show_empty_categories": false,
+      "category_ids": [
+        "sports",
+        "learning",
+        "science",
+        "stories",
+        "games",
+        "music",
+        "entertainment",
+        "creativity",
+        "animals"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "games",
+      "name": "Games",
+      "name_ar": "الألعاب",
+      "enabled": true,
+      "sort_order": 2,
+      "featured": true,
+      "icon": "🎮",
+      "color": "#258EDB",
+      "sections": [
+        "home",
+        "online"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "name_ar": "العلوم",
+      "enabled": true,
+      "sort_order": 3,
+      "featured": true,
+      "icon": "⚗️",
+      "color": "#35B96D",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "stories",
+      "name": "Stories",
+      "name_ar": "القصص",
+      "enabled": true,
+      "sort_order": 4,
+      "featured": true,
+      "icon": "📖",
+      "color": "#9853D6",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "name_ar": "الأناشيد والموسيقى",
+      "enabled": true,
+      "sort_order": 5,
+      "featured": true,
+      "icon": "♫",
+      "color": "#FF9D22",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "name_ar": "الإبداع والفنون",
+      "enabled": true,
+      "sort_order": 6,
+      "featured": true,
+      "icon": "🎨",
+      "color": "#E85C9D",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "name_ar": "الرياضة",
+      "enabled": true,
+      "sort_order": 7,
+      "featured": true,
+      "icon": "⚽",
+      "color": "#258EDB",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "cartoons",
+      "name": "Cartoons",
+      "name_ar": "الرسوم المتحركة",
+      "enabled": true,
+      "sort_order": 8,
+      "featured": true,
+      "icon": "🎬",
+      "color": "#9853D6",
+      "sections": [
+        "home",
+        "online"
+      ]
+    },
+    {
+      "id": "discover",
+      "name": "Discover",
+      "name_ar": "اكتشف",
+      "enabled": true,
+      "sort_order": 9,
+      "featured": true,
+      "icon": "🔎",
+      "color": "#35B96D",
+      "sections": [
+        "home"
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "name_ar": "الترفيه",
+      "enabled": true,
+      "sort_order": 10,
+      "featured": true,
+      "icon": "✨",
+      "color": "#E91E91",
+      "sections": [
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "name_ar": "التعليم",
+      "enabled": true,
+      "sort_order": 1,
+      "featured": true,
+      "icon": "🎓",
+      "color": "#E91E91",
+      "sections": [
+        "home",
+        "online",
+        "offline"
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "name_ar": "عالم الحيوانات",
+      "enabled": true,
+      "sort_order": 12,
+      "featured": false,
+      "icon": "🐾",
+      "color": "#35B96D",
+      "sections": [
+        "offline"
+      ]
+    }
+  ],
+  "features": {
+    "favorites": true,
+    "continue_watching": true,
+    "local_view_counter": true,
+    "online_streaming": true,
+    "offline_library": true
+  },
+  "ads": {
+    "enabled": false,
+    "config_url": "https://rootsooft.github.io/app/raw4/ads-config.json",
+    "provider": "admob",
+    "placements": {
+      "home": false,
+      "online": false,
+      "offline": false,
+      "player": false
+    },
+    "child_directed": true
+  }
+}
