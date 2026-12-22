@@ -229,14 +229,23 @@
   "ads": {
     "enabled": false,
     "config_url": "https://rootsooft.github.io/app/raw4/ads-config.json",
-    "provider": "admob",
+    "provider": "local_demo",
     "placements": {
-      "home": false,
-      "online": false,
-      "offline": false,
+      "banner": true,
+      "native": true,
+      "interstitial": true,
       "player": false
     },
-    "child_directed": true
+    "child_directed": true,
+    "demo_mode": true,
+    "real_ads_enabled": false,
+    "demo_assets": {
+      "banner": "local",
+      "native": "local",
+      "interstitial": "local"
+    },
+    "tracking_enabled": false,
+    "personalized_ads": false
   },
   "about": {
     "title": "About KIDS STREAM",
