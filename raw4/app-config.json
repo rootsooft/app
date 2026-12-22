@@ -1,11 +1,12 @@
 {
   "config_version": 1,
-  "updated_at": "2026-12-20T00:00:00Z",
+  "updated_at": "2026-12-22T00:00:00Z",
   "app": {
     "name": "KIDS STREAM",
     "maintenance_mode": false,
     "minimum_supported_version": 1,
-    "config_refresh_minutes": 60
+    "config_refresh_minutes": 60,
+    "minimum_age": 13
   },
   "endpoints": {
     "online_catalog": "https://rootsooft.github.io/app/raw4/videos.json",
@@ -236,5 +237,16 @@
       "player": false
     },
     "child_directed": true
+  },
+  "about": {
+    "title": "About KIDS STREAM",
+    "description": "Your entertainment world.",
+    "developer": "KIDS STREAM Team",
+    "email": "",
+    "website": ""
+  },
+  "legal": {
+    "privacy_policy_url": "https://rootsooft.github.io/app/privacy-policy.html",
+    "terms_url": "https://rootsooft.github.io/app/terms.html"
   }
 }
