@@ -3,7 +3,7 @@
   "updated_at": "2026-12-22T00:00:00Z",
   "app": {
     "name": "KIDS STREAM",
-    "maintenance_mode": true,
+    "maintenance_mode": false,
     "minimum_supported_version": 1,
     "config_refresh_minutes": 60,
     "minimum_age": 13
