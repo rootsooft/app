@@ -1,21 +1,21 @@
 {
-  "config_version": 1,
+  "config_version": 2,
   "enabled": true,
-  "provider": "admob",
-  "child_directed": true,
+  "mode": "demo_image",
+  "provider": "local",
+  "network_requests": false,
+  "tracking": false,
   "placements": {
-    "home": {
-      "enabled": true
-    },
-    "online": {
-      "enabled": false
-    },
-    "offline": {
-      "enabled": false
-    },
-    "player": {
-      "enabled": false
-    }
-  },
-  "notes": "Ads remain disabled until AdMob integration and child-directed policy review are completed."
+    "home_banner": true,
+    "home_native": true,
+    "online_banner": true,
+    "online_native": true,
+    "offline_banner": true,
+    "offline_native": true,
+    "favorites_banner": true,
+    "categories_banner": true,
+    "games_banner": true,
+    "exit_interstitial": true,
+    "player": false
+  }
 }
