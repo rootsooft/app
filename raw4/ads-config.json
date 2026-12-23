@@ -16,6 +16,6 @@
     "categories_banner": true,
     "games_banner": true,
     "exit_interstitial": true,
-    "player": true
+    "player": false
   }
 }
