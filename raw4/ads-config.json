@@ -5,7 +5,7 @@
   "child_directed": true,
   "placements": {
     "home": {
-      "enabled": false
+      "enabled": true
     },
     "online": {
       "enabled": false
