@@ -1,6 +1,6 @@
 {
   "config_version": 1,
-  "enabled": false,
+  "enabled": true,
   "provider": "admob",
   "child_directed": true,
   "placements": {
