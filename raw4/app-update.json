@@ -1,5 +1,5 @@
 {
-  "update_enabled": true,
+  "update_enabled": false,
   "latest_version_code": 2,
   "minimum_supported_version_code": 1,
   "version_name": "1.1.0",
