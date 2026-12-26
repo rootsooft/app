@@ -7,8 +7,8 @@
       "title": "Video 1",
       "description": "Kids entertainment",
       "category": "Entertainment",
-      "thumbnail": "/v1.jpg",
-      "video_url": "/v1.mp4",
+      "thumbnail": "https://rootsooft.github.io/app/raw5/v1.jpg",
+      "video_url": "https://rootsooft.github.io/app/raw5/v1.mp4",
       "enabled": true,
       "featured": true,
       "sort_order": 1
