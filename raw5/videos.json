@@ -51,7 +51,7 @@
       "enabled": true,
       "featured": false,
       "sort_order": 4,
-      "slider": false,
+      "slider": true,
       "slider_order": 0
     },
     {
@@ -64,7 +64,7 @@
       "enabled": true,
       "featured": false,
       "sort_order": 5,
-      "slider": false,
+      "slider": true,
       "slider_order": 0
     },
     {
@@ -90,7 +90,7 @@
       "enabled": true,
       "featured": false,
       "sort_order": 7,
-      "slider": false,
+      "slider": true,
       "slider_order": 0
     },
     {
@@ -103,7 +103,7 @@
       "enabled": true,
       "featured": false,
       "sort_order": 8,
-      "slider": false,
+      "slider": true,
       "slider_order": 0
     },
     {
