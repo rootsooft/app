@@ -51,8 +51,8 @@
       "title": "Video 5",
       "description": "Kids entertainment",
       "category": "Entertainment",
-      "thumbnail": "/v5.jpg",
-      "video_url": "/v5.mp4",
+      "thumbnail": "https://rootsooft.github.io/app/raw5/v5.jpg",
+      "video_url": "https://rootsooft.github.io/app/raw5/v5.mp4",
       "enabled": true,
       "featured": false,
       "sort_order": 5
