@@ -3,7 +3,7 @@
   "updated_at": "2026-12-20T00:00:00Z",
   "app": {
     "name": "SHAFA VIDEO",
-    "maintenance_mode": true,
+    "maintenance_mode": false,
     "minimum_supported_version": 1,
     "config_refresh_minutes": 60
   },
