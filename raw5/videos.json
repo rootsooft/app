@@ -21,7 +21,7 @@
       "thumbnail": "https://rootsooft.github.io/app/raw5/v2.jpg",
       "video_url": "https://rootsooft.github.io/app/raw5/v2.mp4",
       "enabled": true,
-      "featured": false,
+      "featured": true,
       "sort_order": 2
     },
     {
@@ -32,7 +32,7 @@
       "thumbnail": "https://rootsooft.github.io/app/raw5/v3.jpg",
       "video_url": "https://rootsooft.github.io/app/raw5/v3.mp4",
       "enabled": true,
-      "featured": false,
+      "featured": true,
       "sort_order": 3
     },
     {
@@ -65,7 +65,7 @@
       "thumbnail": "https://rootsooft.github.io/app/raw5/v6.jpg",
       "video_url": "https://rootsooft.github.io/app/raw5/v6.mp4",
       "enabled": true,
-      "featured": false,
+      "featured": true,
       "sort_order": 6
     },
     {
