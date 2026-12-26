@@ -227,7 +227,7 @@
   },
   "ads": {
     "enabled": false,
-    "config_url": "https://rootsooft.github.io/app/raw4/ads-config.json",
+    "config_url": "/ads-config.json",
     "provider": "admob",
     "placements": {
       "home": false,
