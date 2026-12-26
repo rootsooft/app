@@ -8,8 +8,8 @@
     "config_refresh_minutes": 60
   },
   "endpoints": {
-    "online_catalog": "/videos.json",
-    "ads_config": "/ads-config.json"
+    "online_catalog": "https://rootsooft.github.io/app/raw5/videos.json",
+    "ads_config": "https://rootsooft.github.io/app/raw5/ads-config.json"
   },
   "sections": {
     "home": {
