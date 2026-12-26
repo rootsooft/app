@@ -1,0 +1,21 @@
+{
+  "config_version": 1,
+  "enabled": false,
+  "provider": "admob",
+  "child_directed": true,
+  "placements": {
+    "home": {
+      "enabled": false
+    },
+    "online": {
+      "enabled": false
+    },
+    "offline": {
+      "enabled": false
+    },
+    "player": {
+      "enabled": false
+    }
+  },
+  "notes": "Ads remain disabled until AdMob integration and child-directed policy review are completed."
+}
