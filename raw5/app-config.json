@@ -9,7 +9,8 @@
   },
   "endpoints": {
     "online_catalog": "https://rootsooft.github.io/app/raw5/videos.json",
-    "ads_config": "https://rootsooft.github.io/app/raw5/ads-config.json"
+    "ads_config": "https://rootsooft.github.io/app/raw5/ads-config.json",
+    "privacy_policy_url": "https://sites.google.com/view/kzerodevap/"
   },
   "sections": {
     "home": {
@@ -227,7 +228,7 @@
   },
   "ads": {
     "enabled": false,
-    "config_url": "https://rootsooft.github.io/app/raw4/ads-config.json",
+    "config_url": "https://rootsooft.github.io/app/raw5/ads-config.json",
     "provider": "admob",
     "placements": {
       "home": false,
