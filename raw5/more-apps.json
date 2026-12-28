@@ -1,5 +1,5 @@
 {
-  "catalog_version": 2,
+  "catalog_version": 3,
   "updated_at": "2026-12-28T00:00:00Z",
   "enabled": true,
   "maintenance": false,
@@ -89,7 +89,6 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
       "rating": 4.0,
       "rating_count": 69036905,
-      "downloads_tier": "1B+",
       "metrics_updated_at": "2026-06",
       "metrics_source": "Google Play public listing snapshot; approximate historical snapshot"
     },
@@ -115,7 +114,6 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
       "rating": 4.01,
       "rating_count": 168054914,
-      "downloads_tier": "5B+",
       "metrics_updated_at": "2026-06",
       "metrics_source": "Google Play public listing snapshot; approximate historical snapshot"
     },
@@ -141,7 +139,6 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
       "rating": 4.34,
       "rating_count": 35713285,
-      "downloads_tier": "1B+",
       "metrics_updated_at": "2026-06",
       "metrics_source": "Google Play public listing snapshot; approximate historical snapshot"
     },
@@ -167,7 +164,6 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
       "rating": 4.19,
       "rating_count": 48779053,
-      "downloads_tier": "1B+",
       "metrics_updated_at": "2026-06",
       "metrics_source": "Google Play public listing snapshot; approximate historical snapshot"
     },
@@ -193,10 +189,39 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
       "rating": 4.55,
       "rating_count": 41703400,
-      "downloads_tier": "1B+",
       "metrics_updated_at": "2026-06",
       "metrics_source": "Google Play public listing snapshot; approximate historical snapshot"
     }
   ],
-  "banner_ads": []
+  "banner_ads": [],
+  "sections": {
+    "slider": {
+      "enabled": true,
+      "app_ids": [
+        "fake-call-ryan",
+        "tiktok",
+        "roblox"
+      ]
+    },
+    "vertical": {
+      "enabled": true,
+      "max_items": 3,
+      "app_ids": [
+        "fake-call-ryan",
+        "tiktok",
+        "roblox"
+      ]
+    },
+    "all_apps": {
+      "enabled": true,
+      "app_ids": [
+        "fake-call-ryan",
+        "tiktok",
+        "instagram",
+        "spotify",
+        "roblox",
+        "subway-surfers"
+      ]
+    }
+  }
 }
