@@ -1,3 +1,5 @@
+
+```json
 {
   "catalog_version": 1,
   "updated_at": "2026-12-28T00:00:00Z",
@@ -45,5 +47,28 @@
       "sort_order": 3
     }
   ],
-  "apps": []
+  "apps": [
+    {
+      "id": "fake-call-ryan",
+      "enabled": true,
+      "title": {
+        "en": "fake call with ryan family",
+        "ar": "مكالمة وهمية مع عائلة رايان",
+        "fr": "Faux appel avec la famille Ryan"
+      },
+      "description": {
+        "en": "Enjoy a fictional chat and fake call experience for entertainment.",
+        "ar": "استمتع بتجربة محادثة ومكالمة وهمية للترفيه.",
+        "fr": "Profitez d'une expérience de discussion et de faux appels."
+      },
+      "category": "entertainment",
+      "featured": true,
+      "sponsored": false,
+      "sort_order": 1,
+      "package_name": "com.fakeChat.rayan.pinkStudio",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio"
+    }
+  ]
 }
+```
