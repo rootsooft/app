@@ -29,7 +29,7 @@
       "title": {"en": "TikTok", "ar": "تيك توك", "fr": "TikTok"},
       "description": {"en": "Discover short videos, trends and entertainment.", "ar": "اكتشف الفيديوهات القصيرة والترندات والمحتوى الترفيهي.", "fr": "Découvrez des vidéos courtes, des tendances et du divertissement."},
       "category": "entertainment", "featured": true, "sponsored": false, "sort_order": 2,
-      "package_name": "com.zhiliaoapp.musically", "icon_url": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=w240-h480-rw",
+      "package_name": "com.zhiliaoapp.musically", "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically"
     },
     {
@@ -37,7 +37,7 @@
       "title": {"en": "Instagram", "ar": "إنستغرام", "fr": "Instagram"},
       "description": {"en": "Share photos, videos and stories with friends.", "ar": "شارك الصور والفيديوهات والقصص مع أصدقائك.", "fr": "Partagez des photos, des vidéos et des stories avec vos amis."},
       "category": "entertainment", "featured": false, "sponsored": false, "sort_order": 3,
-      "package_name": "com.instagram.android", "icon_url": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q=s48-rw",
+      "package_name": "com.instagram.android", "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android"
     },
     {
@@ -45,7 +45,7 @@
       "title": {"en": "Spotify", "ar": "سبوتيفاي", "fr": "Spotify"},
       "description": {"en": "Listen to music, podcasts and your favorite audio.", "ar": "استمع إلى الموسيقى والبودكاست والمحتوى الصوتي المفضل لديك.", "fr": "Écoutez de la musique, des podcasts et vos contenus audio préférés."},
       "category": "entertainment", "featured": false, "sponsored": false, "sort_order": 4,
-      "package_name": "com.spotify.music", "icon_url": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=w240-h480-rw",
+      "package_name": "com.spotify.music", "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music"
     },
     {
@@ -53,7 +53,7 @@
       "title": {"en": "Roblox", "ar": "روبلوكس", "fr": "Roblox"},
       "description": {"en": "Explore experiences, play games and create adventures.", "ar": "اكتشف التجارب والعب الألعاب واصنع مغامراتك.", "fr": "Explorez des expériences, jouez et créez des aventures."},
       "category": "games", "featured": true, "sponsored": false, "sort_order": 5,
-      "package_name": "com.roblox.client", "icon_url": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE=s48-rw",
+      "package_name": "com.roblox.client", "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client"
     },
     {
@@ -61,7 +61,7 @@
       "title": {"en": "Subway Surfers", "ar": "صب واي سيرفرز", "fr": "Subway Surfers"},
       "description": {"en": "Run, dodge obstacles and collect coins in this endless runner game.", "ar": "اركض وتجنب العقبات واجمع العملات في لعبة الجري الممتعة.", "fr": "Courez, évitez les obstacles et collectez des pièces dans ce jeu sans fin."},
       "category": "games", "featured": false, "sponsored": false, "sort_order": 6,
-      "package_name": "com.kiloo.subwaysurf", "icon_url": "https://play-lh.googleusercontent.com/-DbqO1c0wNGdHFHGpHBeKqTGlVSyeMGCXv3n_ZSpDRSJUZZPMI1_XjcJEEmgllezYtLI7QdkC-gt6mhgbxsD=s48-rw",
+      "package_name": "com.kiloo.subwaysurf", "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf"
     }
   ]
