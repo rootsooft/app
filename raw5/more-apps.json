@@ -1,0 +1,49 @@
+{
+  "catalog_version": 1,
+  "updated_at": "2026-12-28T00:00:00Z",
+  "enabled": true,
+  "maintenance": false,
+  "display": {
+    "title": {
+      "en": "More Apps",
+      "ar": "تطبيقات أخرى",
+      "fr": "Plus d’applications"
+    },
+    "show_categories": true,
+    "show_search": true,
+    "show_sponsored_badge": true
+  },
+  "categories": [
+    {
+      "id": "featured",
+      "title": {
+        "en": "Featured",
+        "ar": "مميزة",
+        "fr": "À la une"
+      },
+      "enabled": true,
+      "sort_order": 1
+    },
+    {
+      "id": "entertainment",
+      "title": {
+        "en": "Entertainment",
+        "ar": "ترفيه",
+        "fr": "Divertissement"
+      },
+      "enabled": true,
+      "sort_order": 2
+    },
+    {
+      "id": "games",
+      "title": {
+        "en": "Games",
+        "ar": "ألعاب",
+        "fr": "Jeux"
+      },
+      "enabled": true,
+      "sort_order": 3
+    }
+  ],
+  "apps": []
+}
