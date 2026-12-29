@@ -71,7 +71,11 @@
         "slider": true,
         "vertical": true,
         "all_apps": true
-      }
+      },
+      "rating": 4.5,
+      "rating_count": 1250,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "UI layout test data; not a verified Google Play rating"
     },
     {
       "id": "tiktok",
