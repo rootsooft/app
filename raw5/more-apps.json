@@ -1,6 +1,6 @@
 {
-  "catalog_version": 4,
-  "updated_at": "2026-12-29T00:00:00Z",
+  "catalog_version": 5,
+  "updated_at": "2026-12-29T09:15:00+01:00",
   "enabled": true,
   "maintenance": false,
   "display": {
@@ -238,6 +238,29 @@
         "fake-call-ryan",
         "tiktok",
         "roblox"
+      ],
+      "items": [
+        {
+          "app_id": "fake-call-ryan",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
+          "ad_badge": true,
+          "banner_image_url": "https://play-lh.googleusercontent.com/VzByhRZjdQHK81otnwXDIMSHW6QNMsfRGgJ4HXyVHMMV96bDKmhMOMyH60lnW_78F2bMDycwNN1HUUkKwg_Eqg=w240-h480-rw"
+        },
+        {
+          "app_id": "tiktok",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+          "ad_badge": true,
+          "banner_image_url": ""
+        },
+        {
+          "app_id": "roblox",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
+          "ad_badge": true,
+          "banner_image_url": ""
+        }
       ]
     },
     "vertical": {
@@ -247,6 +270,26 @@
         "fake-call-ryan",
         "tiktok",
         "roblox"
+      ],
+      "items": [
+        {
+          "app_id": "fake-call-ryan",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
+          "ad_badge": true
+        },
+        {
+          "app_id": "tiktok",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+          "ad_badge": true
+        },
+        {
+          "app_id": "roblox",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
+          "ad_badge": true
+        }
       ]
     },
     "all_apps": {
@@ -259,6 +302,44 @@
         "spotify",
         "roblox",
         "subway-surfers"
+      ],
+      "items": [
+        {
+          "app_id": "fake-call-ryan",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
+          "ad_badge": true
+        },
+        {
+          "app_id": "tiktok",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+          "ad_badge": true
+        },
+        {
+          "app_id": "instagram",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+          "ad_badge": true
+        },
+        {
+          "app_id": "spotify",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
+          "ad_badge": true
+        },
+        {
+          "app_id": "roblox",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
+          "ad_badge": true
+        },
+        {
+          "app_id": "subway-surfers",
+          "enabled": true,
+          "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
+          "ad_badge": true
+        }
       ]
     }
   }
