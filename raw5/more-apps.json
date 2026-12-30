@@ -1,6 +1,6 @@
 {
-  "catalog_version": 5,
-  "updated_at": "2026-12-29T09:15:00+01:00",
+  "catalog_version": 6,
+  "updated_at": "2026-12-30T00:00:00+01:00",
   "enabled": true,
   "maintenance": false,
   "display": {
@@ -231,6 +231,402 @@
         "vertical": false,
         "all_apps": true
       }
+    },
+    {
+      "id": "demo-cinema-wave",
+      "enabled": true,
+      "title": {
+        "en": "Cinema Wave",
+        "ar": "سينما ويف",
+        "fr": "Cinema Wave"
+      },
+      "description": {
+        "en": "Stream clips and discover fresh entertainment every day.",
+        "ar": "شاهد المقاطع واكتشف محتوى ترفيهياً جديداً كل يوم.",
+        "fr": "Regardez des vidéos et découvrez du divertissement chaque jour."
+      },
+      "category": "entertainment",
+      "featured": true,
+      "sponsored": false,
+      "sort_order": 7,
+      "package_name": "com.shafavideo.demo.cinemawave",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cinema.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": true,
+        "vertical": true,
+        "all_apps": true
+      },
+      "rating": 4.8,
+      "rating_count": 286,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-pulse-care",
+      "enabled": true,
+      "title": {
+        "en": "Pulse Care",
+        "ar": "نبض كير",
+        "fr": "Pulse Care"
+      },
+      "description": {
+        "en": "Keep simple wellness habits and track your daily routine.",
+        "ar": "تابع عاداتك الصحية البسيطة ونظّم روتينك اليومي.",
+        "fr": "Suivez vos habitudes bien-être et organisez votre routine."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 8,
+      "package_name": "com.shafavideo.demo.pulsecare",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-health.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.1,
+      "rating_count": 143,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-voice-glow",
+      "enabled": true,
+      "title": {
+        "en": "Voice Glow",
+        "ar": "صوت غلو",
+        "fr": "Voice Glow"
+      },
+      "description": {
+        "en": "Explore voice tools and playful sound effects.",
+        "ar": "اكتشف أدوات الصوت والمؤثرات الصوتية الممتعة.",
+        "fr": "Découvrez des outils vocaux et des effets sonores amusants."
+      },
+      "category": "entertainment",
+      "featured": true,
+      "sponsored": false,
+      "sort_order": 9,
+      "package_name": "com.shafavideo.demo.voiceglow",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": true,
+        "vertical": true,
+        "all_apps": true
+      },
+      "rating": 4.6,
+      "rating_count": 512,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-eco-leaf",
+      "enabled": true,
+      "title": {
+        "en": "Eco Leaf",
+        "ar": "إيكو ليف",
+        "fr": "Eco Leaf"
+      },
+      "description": {
+        "en": "Discover nature tips and small ideas for greener living.",
+        "ar": "اكتشف نصائح الطبيعة وأفكاراً بسيطة لحياة أكثر خضرة.",
+        "fr": "Découvrez des conseils nature et des idées pour un quotidien plus vert."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 10,
+      "package_name": "com.shafavideo.demo.ecoleaf",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-nature.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.3,
+      "rating_count": 97,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-nova-notes",
+      "enabled": true,
+      "title": {
+        "en": "Nova Notes",
+        "ar": "نوفا نوتس",
+        "fr": "Nova Notes"
+      },
+      "description": {
+        "en": "Organize ideas, notes and daily reminders in one place.",
+        "ar": "نظّم أفكارك وملاحظاتك وتذكيراتك اليومية في مكان واحد.",
+        "fr": "Organisez vos idées, notes et rappels quotidiens au même endroit."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 11,
+      "package_name": "com.shafavideo.demo.novanotes",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-notes.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.9,
+      "rating_count": 824,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-fresh-cart",
+      "enabled": true,
+      "title": {
+        "en": "Fresh Cart",
+        "ar": "فريش كارت",
+        "fr": "Fresh Cart"
+      },
+      "description": {
+        "en": "Browse a colorful collection of everyday shopping ideas.",
+        "ar": "تصفّح مجموعة ملوّنة من أفكار التسوق اليومية.",
+        "fr": "Parcourez une collection colorée d’idées shopping du quotidien."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 12,
+      "package_name": "com.shafavideo.demo.freshcart",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-market.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.0,
+      "rating_count": 231,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-royal-chess",
+      "enabled": true,
+      "title": {
+        "en": "Royal Chess",
+        "ar": "الشطرنج الملكي",
+        "fr": "Échecs Royal"
+      },
+      "description": {
+        "en": "Enjoy quick chess challenges and sharpen your strategy.",
+        "ar": "استمتع بتحديات الشطرنج وطوّر مهاراتك في التخطيط.",
+        "fr": "Jouez à des défis d’échecs et améliorez votre stratégie."
+      },
+      "category": "games",
+      "featured": true,
+      "sponsored": false,
+      "sort_order": 13,
+      "package_name": "com.shafavideo.demo.royalchess",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": true,
+        "vertical": true,
+        "all_apps": true
+      },
+      "rating": 4.7,
+      "rating_count": 376,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-sound-rush",
+      "enabled": true,
+      "title": {
+        "en": "Sound Rush",
+        "ar": "ساوند راش",
+        "fr": "Sound Rush"
+      },
+      "description": {
+        "en": "Listen to radio-style mixes and discover new sounds.",
+        "ar": "استمع إلى مزيج إذاعي واكتشف أصواتاً جديدة.",
+        "fr": "Écoutez des sélections façon radio et découvrez de nouveaux sons."
+      },
+      "category": "entertainment",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 14,
+      "package_name": "com.shafavideo.demo.soundrush",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-radio.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.2,
+      "rating_count": 188,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-orbit-world",
+      "enabled": true,
+      "title": {
+        "en": "Orbit World",
+        "ar": "عالم المدار",
+        "fr": "Orbit World"
+      },
+      "description": {
+        "en": "Explore planets, stars and fascinating space facts.",
+        "ar": "اكتشف الكواكب والنجوم ومعلومات ممتعة عن الف’espace.",
+        "fr": "Explorez les planètes, les étoiles et l’espace."
+      },
+      "category": "entertainment",
+      "featured": true,
+      "sponsored": false,
+      "sort_order": 15,
+      "package_name": "com.shafavideo.demo.orbitworld",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-space.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.5,
+      "rating_count": 643,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-time-flow",
+      "enabled": true,
+      "title": {
+        "en": "Time Flow",
+        "ar": "تايم فلو",
+        "fr": "Time Flow"
+      },
+      "description": {
+        "en": "Manage your time with a clean and simple timer.",
+        "ar": "نظّم وقتك باستخدام مؤقّت بسيط وأنيق.",
+        "fr": "Gérez votre temps avec un minuteur simple et élégant."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 16,
+      "package_name": "com.shafavideo.demo.timeflow",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-timer.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 3.9,
+      "rating_count": 119,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-chef-studio",
+      "enabled": true,
+      "title": {
+        "en": "Chef Studio",
+        "ar": "استوديو الطاهي",
+        "fr": "Chef Studio"
+      },
+      "description": {
+        "en": "Find cooking inspiration and easy recipe ideas.",
+        "ar": "اكتشف أفكاراً ملهمة للطبخ ووصفات سهلة.",
+        "fr": "Trouvez l’inspiration culinaire et des recettes faciles."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 17,
+      "package_name": "com.shafavideo.demo.chefstudio",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cook.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.4,
+      "rating_count": 405,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
+    },
+    {
+      "id": "demo-green-bloom",
+      "enabled": true,
+      "title": {
+        "en": "Green Bloom",
+        "ar": "جرين بلوم",
+        "fr": "Green Bloom"
+      },
+      "description": {
+        "en": "Explore plants, flowers and ideas for a greener home.",
+        "ar": "اكتشف النباتات والزهور وأفكاراً لمنزل أكثر خضرة.",
+        "fr": "Découvrez les plantes, les fleurs et des idées pour une maison plus verte."
+      },
+      "category": "featured",
+      "featured": false,
+      "sponsored": false,
+      "sort_order": 18,
+      "package_name": "com.shafavideo.demo.greenbloom",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-garden.png",
+      "store_url": "",
+      "ad_badge": false,
+      "sections": {
+        "slider": false,
+        "vertical": false,
+        "all_apps": true
+      },
+      "rating": 4.6,
+      "rating_count": 297,
+      "metrics_updated_at": "2026-12",
+      "metrics_source": "DEMO_ONLY — fictional UI preview data; not a real app-store rating",
+      "demo_data": true,
+      "install_enabled": false
     }
   ],
   "banner_ads": [],
@@ -241,7 +637,10 @@
       "app_ids": [
         "fake-call-ryan",
         "tiktok",
-        "roblox"
+        "roblox",
+        "demo-cinema-wave",
+        "demo-voice-glow",
+        "demo-royal-chess"
       ],
       "items": [
         {
@@ -264,6 +663,30 @@
           "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
           "ad_badge": true,
           "banner_image_url": ""
+        },
+        {
+          "app_id": "demo-cinema-wave",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cinema.png",
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-voice-glow",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png",
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-royal-chess",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png",
+          "install_enabled": false
         }
       ]
     },
@@ -273,7 +696,10 @@
       "app_ids": [
         "fake-call-ryan",
         "tiktok",
-        "roblox"
+        "roblox",
+        "demo-cinema-wave",
+        "demo-voice-glow",
+        "demo-royal-chess"
       ],
       "items": [
         {
@@ -293,6 +719,27 @@
           "enabled": true,
           "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
           "ad_badge": true
+        },
+        {
+          "app_id": "demo-cinema-wave",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-voice-glow",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-royal-chess",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
         }
       ]
     },
@@ -305,7 +752,19 @@
         "instagram",
         "spotify",
         "roblox",
-        "subway-surfers"
+        "subway-surfers",
+        "demo-cinema-wave",
+        "demo-pulse-care",
+        "demo-voice-glow",
+        "demo-eco-leaf",
+        "demo-nova-notes",
+        "demo-fresh-cart",
+        "demo-royal-chess",
+        "demo-sound-rush",
+        "demo-orbit-world",
+        "demo-time-flow",
+        "demo-chef-studio",
+        "demo-green-bloom"
       ],
       "items": [
         {
@@ -343,8 +802,97 @@
           "enabled": true,
           "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
           "ad_badge": true
+        },
+        {
+          "app_id": "demo-cinema-wave",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-pulse-care",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-voice-glow",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-eco-leaf",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-nova-notes",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-fresh-cart",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-royal-chess",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-sound-rush",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-orbit-world",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-time-flow",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-chef-studio",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
+        },
+        {
+          "app_id": "demo-green-bloom",
+          "enabled": true,
+          "store_url": "",
+          "ad_badge": false,
+          "install_enabled": false
         }
       ]
     }
+  },
+  "demo_notice": {
+    "en": "Demo entries and ratings are fictional sample data for interface testing only.",
+    "ar": "التطبيقات والتقييمات المضافة بيانات تجريبية وهمية لاختبار الواجهة فقط.",
+    "fr": "Les applications et notes ajoutées sont des données fictives réservées aux tests de l’interface."
   }
 }
