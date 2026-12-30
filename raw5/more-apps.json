@@ -283,7 +283,7 @@
       "sponsored": false,
       "sort_order": 8,
       "package_name": "com.shafavideo.demo.pulsecare",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-health.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-health.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -316,7 +316,7 @@
       "sponsored": false,
       "sort_order": 9,
       "package_name": "com.shafavideo.demo.voiceglow",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-voice.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -349,7 +349,7 @@
       "sponsored": false,
       "sort_order": 10,
       "package_name": "com.shafavideo.demo.ecoleaf",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-nature.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-nature.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -382,7 +382,7 @@
       "sponsored": false,
       "sort_order": 11,
       "package_name": "com.shafavideo.demo.novanotes",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-notes.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-notes.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -415,7 +415,7 @@
       "sponsored": false,
       "sort_order": 12,
       "package_name": "com.shafavideo.demo.freshcart",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-market.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-market.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -448,7 +448,7 @@
       "sponsored": false,
       "sort_order": 13,
       "package_name": "com.shafavideo.demo.royalchess",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-chess.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -481,7 +481,7 @@
       "sponsored": false,
       "sort_order": 14,
       "package_name": "com.shafavideo.demo.soundrush",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-radio.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-radio.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -514,7 +514,7 @@
       "sponsored": false,
       "sort_order": 15,
       "package_name": "com.shafavideo.demo.orbitworld",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-space.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-space.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -547,7 +547,7 @@
       "sponsored": false,
       "sort_order": 16,
       "package_name": "com.shafavideo.demo.timeflow",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-timer.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-timer.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -580,7 +580,7 @@
       "sponsored": false,
       "sort_order": 17,
       "package_name": "com.shafavideo.demo.chefstudio",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cook.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cook.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -613,7 +613,7 @@
       "sponsored": false,
       "sort_order": 18,
       "package_name": "com.shafavideo.demo.greenbloom",
-      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-garden.png",
+      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-garden.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -669,7 +669,7 @@
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cinema.png",
+          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
           "install_enabled": false
         },
         {
@@ -677,7 +677,7 @@
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png",
+          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-voice.png",
           "install_enabled": false
         },
         {
@@ -685,7 +685,7 @@
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png",
+          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-chess.png",
           "install_enabled": false
         }
       ]
