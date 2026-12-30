@@ -1,6 +1,6 @@
 {
-  "catalog_version": 6,
-  "updated_at": "2026-12-30T00:00:00+01:00",
+  "catalog_version": 7,
+  "updated_at": "2026-12-30T00:00:00+00:00",
   "enabled": true,
   "maintenance": false,
   "display": {
@@ -47,192 +47,6 @@
   ],
   "apps": [
     {
-      "id": "fake-call-ryan",
-      "enabled": true,
-      "title": {
-        "en": "fake call with ryan family",
-        "ar": "مكالمة وهمية مع عائلة رايان",
-        "fr": "Faux appel avec la famille Ryan"
-      },
-      "description": {
-        "en": "Enjoy a fictional chat and fake call experience for entertainment.",
-        "ar": "استمتع بتجربة محادثة ومكالمة وهمية للترفيه.",
-        "fr": "Profitez d'une expérience de discussion et de faux appels."
-      },
-      "category": "entertainment",
-      "featured": true,
-      "sponsored": false,
-      "sort_order": 1,
-      "package_name": "com.fakeChat.rayan.pinkStudio",
-      "icon_url": "https://play-lh.googleusercontent.com/VzByhRZjdQHK81otnwXDIMSHW6QNMsfRGgJ4HXyVHMMV96bDKmhMOMyH60lnW_78F2bMDycwNN1HUUkKwg_Eqg=w240-h480-rw",
-      "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
-      "ad_badge": true,
-      "sections": {
-        "slider": true,
-        "vertical": true,
-        "all_apps": true
-      },
-      "rating": 4.5,
-      "rating_count": 1250,
-      "metrics_updated_at": "2026-12",
-      "metrics_source": "UI layout test data; not a verified Google Play rating"
-    },
-    {
-      "id": "tiktok",
-      "enabled": true,
-      "title": {
-        "en": "TikTok",
-        "ar": "تيك توك",
-        "fr": "TikTok"
-      },
-      "description": {
-        "en": "Discover short videos, trends and entertainment.",
-        "ar": "اكتشف الفيديوهات القصيرة والترندات والمحتوى الترفيهي.",
-        "fr": "Découvrez des vidéos courtes, des tendances et du divertissement."
-      },
-      "category": "entertainment",
-      "featured": true,
-      "sponsored": false,
-      "sort_order": 2,
-      "package_name": "com.zhiliaoapp.musically",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-      "rating": 4.0,
-      "rating_count": 69036905,
-      "metrics_updated_at": "2026-06",
-      "metrics_source": "Google Play public listing snapshot; approximate historical snapshot",
-      "ad_badge": true,
-      "sections": {
-        "slider": true,
-        "vertical": true,
-        "all_apps": true
-      }
-    },
-    {
-      "id": "instagram",
-      "enabled": true,
-      "title": {
-        "en": "Instagram",
-        "ar": "إنستغرام",
-        "fr": "Instagram"
-      },
-      "description": {
-        "en": "Share photos, videos and stories with friends.",
-        "ar": "شارك الصور والفيديوهات والقصص مع أصدقائك.",
-        "fr": "Partagez des photos, des vidéos et des stories avec vos amis."
-      },
-      "category": "entertainment",
-      "featured": false,
-      "sponsored": false,
-      "sort_order": 3,
-      "package_name": "com.instagram.android",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
-      "rating": 4.01,
-      "rating_count": 168054914,
-      "metrics_updated_at": "2026-06",
-      "metrics_source": "Google Play public listing snapshot; approximate historical snapshot",
-      "ad_badge": true,
-      "sections": {
-        "slider": false,
-        "vertical": false,
-        "all_apps": true
-      }
-    },
-    {
-      "id": "spotify",
-      "enabled": true,
-      "title": {
-        "en": "Spotify",
-        "ar": "سبوتيفاي",
-        "fr": "Spotify"
-      },
-      "description": {
-        "en": "Listen to music, podcasts and your favorite audio.",
-        "ar": "استمع إلى الموسيقى والبودكاست والمحتوى الصوتي المفضل لديك.",
-        "fr": "Écoutez de la musique, des podcasts et vos contenus audio préférés."
-      },
-      "category": "entertainment",
-      "featured": false,
-      "sponsored": false,
-      "sort_order": 4,
-      "package_name": "com.spotify.music",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
-      "rating": 4.34,
-      "rating_count": 35713285,
-      "metrics_updated_at": "2026-06",
-      "metrics_source": "Google Play public listing snapshot; approximate historical snapshot",
-      "ad_badge": true,
-      "sections": {
-        "slider": false,
-        "vertical": false,
-        "all_apps": true
-      }
-    },
-    {
-      "id": "roblox",
-      "enabled": true,
-      "title": {
-        "en": "Roblox",
-        "ar": "روبلوكس",
-        "fr": "Roblox"
-      },
-      "description": {
-        "en": "Explore experiences, play games and create adventures.",
-        "ar": "اكتشف التجارب والعب الألعاب واصنع مغامراتك.",
-        "fr": "Explorez des expériences, jouez et créez des aventures."
-      },
-      "category": "games",
-      "featured": true,
-      "sponsored": false,
-      "sort_order": 5,
-      "package_name": "com.roblox.client",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
-      "rating": 4.19,
-      "rating_count": 48779053,
-      "metrics_updated_at": "2026-06",
-      "metrics_source": "Google Play public listing snapshot; approximate historical snapshot",
-      "ad_badge": true,
-      "sections": {
-        "slider": true,
-        "vertical": true,
-        "all_apps": true
-      }
-    },
-    {
-      "id": "subway-surfers",
-      "enabled": true,
-      "title": {
-        "en": "Subway Surfers",
-        "ar": "صب واي سيرفرز",
-        "fr": "Subway Surfers"
-      },
-      "description": {
-        "en": "Run, dodge obstacles and collect coins in this endless runner game.",
-        "ar": "اركض وتجنب العقبات واجمع العملات في لعبة الجري الممتعة.",
-        "fr": "Courez, évitez les obstacles et collectez des pièces dans ce jeu sans fin."
-      },
-      "category": "games",
-      "featured": false,
-      "sponsored": false,
-      "sort_order": 6,
-      "package_name": "com.kiloo.subwaysurf",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
-      "rating": 4.55,
-      "rating_count": 41703400,
-      "metrics_updated_at": "2026-06",
-      "metrics_source": "Google Play public listing snapshot; approximate historical snapshot",
-      "ad_badge": true,
-      "sections": {
-        "slider": false,
-        "vertical": false,
-        "all_apps": true
-      }
-    },
-    {
       "id": "demo-cinema-wave",
       "enabled": true,
       "title": {
@@ -248,9 +62,9 @@
       "category": "entertainment",
       "featured": true,
       "sponsored": false,
-      "sort_order": 7,
+      "sort_order": 1,
       "package_name": "com.shafavideo.demo.cinemawave",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cinema.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -281,9 +95,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 8,
+      "sort_order": 2,
       "package_name": "com.shafavideo.demo.pulsecare",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-health.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-health.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -314,9 +128,9 @@
       "category": "entertainment",
       "featured": true,
       "sponsored": false,
-      "sort_order": 9,
+      "sort_order": 3,
       "package_name": "com.shafavideo.demo.voiceglow",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-voice.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -347,9 +161,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 10,
+      "sort_order": 4,
       "package_name": "com.shafavideo.demo.ecoleaf",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-nature.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-nature.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -380,9 +194,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 11,
+      "sort_order": 5,
       "package_name": "com.shafavideo.demo.novanotes",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-notes.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-notes.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -413,9 +227,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 12,
+      "sort_order": 6,
       "package_name": "com.shafavideo.demo.freshcart",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-market.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-market.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -446,9 +260,9 @@
       "category": "games",
       "featured": true,
       "sponsored": false,
-      "sort_order": 13,
+      "sort_order": 7,
       "package_name": "com.shafavideo.demo.royalchess",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-chess.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -479,9 +293,9 @@
       "category": "entertainment",
       "featured": false,
       "sponsored": false,
-      "sort_order": 14,
+      "sort_order": 8,
       "package_name": "com.shafavideo.demo.soundrush",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-radio.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-radio.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -512,9 +326,9 @@
       "category": "entertainment",
       "featured": true,
       "sponsored": false,
-      "sort_order": 15,
+      "sort_order": 9,
       "package_name": "com.shafavideo.demo.orbitworld",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-space.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-space.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -545,9 +359,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 16,
+      "sort_order": 10,
       "package_name": "com.shafavideo.demo.timeflow",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-timer.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-timer.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -578,9 +392,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 17,
+      "sort_order": 11,
       "package_name": "com.shafavideo.demo.chefstudio",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cook.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cook.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -611,9 +425,9 @@
       "category": "featured",
       "featured": false,
       "sponsored": false,
-      "sort_order": 18,
+      "sort_order": 12,
       "package_name": "com.shafavideo.demo.greenbloom",
-      "icon_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-garden.png",
+      "icon_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-garden.png",
       "store_url": "",
       "ad_badge": false,
       "sections": {
@@ -635,58 +449,34 @@
       "enabled": true,
       "max_items": 0,
       "app_ids": [
-        "fake-call-ryan",
-        "tiktok",
-        "roblox",
         "demo-cinema-wave",
         "demo-voice-glow",
         "demo-royal-chess"
       ],
       "items": [
         {
-          "app_id": "fake-call-ryan",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
-          "ad_badge": true,
-          "banner_image_url": "https://play-lh.googleusercontent.com/VzByhRZjdQHK81otnwXDIMSHW6QNMsfRGgJ4HXyVHMMV96bDKmhMOMyH60lnW_78F2bMDycwNN1HUUkKwg_Eqg=w240-h480-rw"
-        },
-        {
-          "app_id": "tiktok",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-          "ad_badge": true,
-          "banner_image_url": ""
-        },
-        {
-          "app_id": "roblox",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
-          "ad_badge": true,
-          "banner_image_url": ""
-        },
-        {
           "app_id": "demo-cinema-wave",
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
-          "install_enabled": false
+          "install_enabled": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-cinema.png"
         },
         {
           "app_id": "demo-voice-glow",
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-voice.png",
-          "install_enabled": false
+          "install_enabled": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-voice.png"
         },
         {
           "app_id": "demo-royal-chess",
           "enabled": true,
           "store_url": "",
           "ad_badge": false,
-          "banner_image_url": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-chess.png",
-          "install_enabled": false
+          "install_enabled": false,
+          "banner_image_url": "https://rootsooft.github.io/app/raw4/more-apps/demo-icons/demo-chess.png"
         }
       ]
     },
@@ -694,32 +484,11 @@
       "enabled": true,
       "max_items": 3,
       "app_ids": [
-        "fake-call-ryan",
-        "tiktok",
-        "roblox",
         "demo-cinema-wave",
         "demo-voice-glow",
         "demo-royal-chess"
       ],
       "items": [
-        {
-          "app_id": "fake-call-ryan",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
-          "ad_badge": true
-        },
-        {
-          "app_id": "tiktok",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-          "ad_badge": true
-        },
-        {
-          "app_id": "roblox",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
-          "ad_badge": true
-        },
         {
           "app_id": "demo-cinema-wave",
           "enabled": true,
@@ -747,12 +516,6 @@
       "enabled": true,
       "max_items": 0,
       "app_ids": [
-        "fake-call-ryan",
-        "tiktok",
-        "instagram",
-        "spotify",
-        "roblox",
-        "subway-surfers",
         "demo-cinema-wave",
         "demo-pulse-care",
         "demo-voice-glow",
@@ -767,42 +530,6 @@
         "demo-green-bloom"
       ],
       "items": [
-        {
-          "app_id": "fake-call-ryan",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.fakeChat.rayan.pinkStudio",
-          "ad_badge": true
-        },
-        {
-          "app_id": "tiktok",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-          "ad_badge": true
-        },
-        {
-          "app_id": "instagram",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
-          "ad_badge": true
-        },
-        {
-          "app_id": "spotify",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
-          "ad_badge": true
-        },
-        {
-          "app_id": "roblox",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client",
-          "ad_badge": true
-        },
-        {
-          "app_id": "subway-surfers",
-          "enabled": true,
-          "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
-          "ad_badge": true
-        },
         {
           "app_id": "demo-cinema-wave",
           "enabled": true,
