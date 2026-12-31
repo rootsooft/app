@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "config_version": 1,
+  "ads": {
+    "enabled": false,
+    "test_mode": true,
+    "max_ads_per_session": 6,
+    "max_interstitials_per_session": 2,
+    "minimum_session_age_ms": 60000,
+    "minimum_interval_ms": 180000,
+    "minimum_fill_rate": 0.20
+  },
+  "formats": {
+    "banner": {
+      "enabled": false,
+      "network": "ADMOB",
+      "ad_unit_id": "ca-app-pub-3940256099942544/9214589741"
+    },
+    "native": {
+      "enabled": false,
+      "network": "ADMOB",
+      "ad_unit_id": "ca-app-pub-3940256099942544/2247696110"
+    },
+    "interstitial": {
+      "enabled": false,
+      "network": "ADMOB",
+      "ad_unit_id": "ca-app-pub-3940256099942544/1033173712"
+    },
+    "rewarded": {
+      "enabled": false,
+      "network": "ADMOB",
+      "ad_unit_id": "ca-app-pub-3940256099942544/5224354917"
+    }
+  }
+}
