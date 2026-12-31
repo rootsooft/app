@@ -34,5 +34,5 @@
     "player": false
   },
   "ad_unit_ids_type": "google_official_test_ids",
-  "notes": "Development-only AdMob test configuration. Uses Google's official test ad unit IDs. Network requests are enabled for testing only. Tracking is disabled. Child-directed treatment remains enabled. Player and exit placements remain disabled. Do not replace test IDs with production IDs until consent, child-directed policy, and release requirements are reviewed."
+  "notes": "Development-only AdMob test mode. Official Google test unit IDs are used. Tracking is disabled. Player and exit placements remain disabled during validation."
 }
