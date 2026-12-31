@@ -1,0 +1,52 @@
+{
+  "AppRedirect": {
+    "status": false,
+    "redirectURL": "",
+    "version": ""
+  },
+  "AdsController": {
+    "ShowAds": false,
+    "BannerNetwork": "admob",
+    "InterstitialNetwork": "admob",
+    "InterstitialSPNetwork": "",
+    "NativeNetwork": "admob",
+    "RewardNetwork": "admob",
+    "AdInterval": 3,
+    "NativeAdRow": 4,
+    "AdPlacement": {
+      "AdMobBanner": "ca-app-pub-3940256099942544/9214589741",
+      "AdMobInterstitial": "ca-app-pub-3940256099942544/1033173712",
+      "AdMobInterstitialSP": "",
+      "AdMobNative": "ca-app-pub-3940256099942544/2247696110",
+      "AdMobReward": "ca-app-pub-3940256099942544/5224354917",
+      "FacebookBanner": "",
+      "FacebookInterstitial": "",
+      "FacebookInterstitialSP": "",
+      "FacebookNative": "",
+      "FacebookReward": "",
+      "ApplovinKey": "",
+      "ApplovinBanner": "",
+      "ApplovinInterstitial": "",
+      "ApplovinInterstitialSP": "",
+      "ApplovinNative": "",
+      "ApplovinReward": "",
+      "PrivacyURL": "https://example.com/privacy",
+      "OnesignalID": "",
+      "WebURL": "",
+      "AppVersion": "1.0.0",
+      "AppAuthor": "Your Name",
+      "AppEmail": "developer@example.com",
+      "AppWebsite": "https://example.com",
+      "AdBlockCountries": ""
+    },
+    "PopAdSetting": {
+      "icon": "",
+      "preview": "",
+      "title": "",
+      "button_title": "",
+      "button_url": "",
+      "showBtnClose": true,
+      "showFullScreen": false
+    }
+  }
+}
