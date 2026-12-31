@@ -5,7 +5,7 @@
     "version": ""
   },
   "AdsController": {
-    "ShowAds": false,
+    "ShowAds": true,
     "BannerNetwork": "admob",
     "InterstitialNetwork": "admob",
     "InterstitialSPNetwork": "",
