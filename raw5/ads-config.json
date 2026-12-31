@@ -1,25 +1,14 @@
 {
   "config_version": 2,
   "enabled": true,
+  "mode": "admob",
   "provider": "admob",
+  "network_requests": true,
+  "tracking": false,
   "child_directed": true,
-  "placements": {
-    "home": {
-      "enabled": false
-    },
-    "online": {
-      "enabled": false
-    },
-    "offline": {
-      "enabled": false
-    },
-    "player": {
-      "enabled": false
-    }
-  },
-  "notes": "Official Google test ad unit IDs are configured for development only. Ads and all placements remain disabled until the app integration, consent flow, and child-directed policy review are completed. Replace test IDs with production IDs only for a properly configured release.",
-  "test_ad_unit_ids": {
+  "ad_unit_ids": {
     "app_open": "ca-app-pub-3940256099942544/9257395921",
+    "banner": "ca-app-pub-3940256099942544/9214589741",
     "banner_adaptive_anchored": "ca-app-pub-3940256099942544/9214589741",
     "banner_adaptive_inline": "ca-app-pub-3940256099942544/9214589741",
     "banner_fixed": "ca-app-pub-3940256099942544/6300978111",
@@ -30,5 +19,20 @@
     "native_video": "ca-app-pub-3940256099942544/1044960115",
     "picture_in_picture": "ca-app-pub-3940256099942544/9657123429",
     "squeezeback": "ca-app-pub-3940256099942544/9983381271"
-  }
+  },
+  "placements": {
+    "home_banner": true,
+    "home_native": true,
+    "online_banner": true,
+    "online_native": true,
+    "offline_banner": true,
+    "offline_native": true,
+    "favorites_banner": true,
+    "categories_banner": true,
+    "games_banner": true,
+    "exit_interstitial": false,
+    "player": false
+  },
+  "ad_unit_ids_type": "google_official_test_ids",
+  "notes": "Development-only AdMob test configuration. Uses Google's official test ad unit IDs. Network requests are enabled for testing only. Tracking is disabled. Child-directed treatment remains enabled. Player and exit placements remain disabled. Do not replace test IDs with production IDs until consent, child-directed policy, and release requirements are reviewed."
 }
