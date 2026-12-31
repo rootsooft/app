@@ -1,35 +1,57 @@
 {
-  "schema_version": 1,
-  "config_version": 1,
-  "ads": {
-    "enabled": false,
-    "test_mode": true,
-    "max_ads_per_session": 6,
-    "max_interstitials_per_session": 2,
-    "minimum_session_age_ms": 60000,
-    "minimum_interval_ms": 180000,
-    "minimum_fill_rate": 0.20
+  "AppRedirect": {
+    "status": false,
+    "redirectURL": "",
+    "version": ""
   },
-  "formats": {
-    "banner": {
-      "enabled": false,
-      "network": "ADMOB",
-      "ad_unit_id": "ca-app-pub-3940256099942544/9214589741"
+  "AdsController": {
+    "ShowAds": true,
+    "BannerNetwork": "admob",
+    "InterstitialNetwork": "admob",
+    "InterstitialSPNetwork": "",
+    "NativeNetwork": "admob",
+    "RewardNetwork": "admob",
+    "AdInterval": 3,
+    "NativeAdRow": 4,
+    "AdPlacement": {
+      "AdMobBanner": "ca-app-pub-3940256099942544/9214589741",
+      "AdMobInterstitial": "ca-app-pub-3940256099942544/1033173712",
+      "AdMobInterstitialSP": "",
+      "AdMobNative": "ca-app-pub-3940256099942544/2247696110",
+      "AdMobReward": "ca-app-pub-3940256099942544/5224354917",
+      "FacebookBanner": "",
+      "FacebookInterstitial": "",
+      "FacebookInterstitialSP": "",
+      "FacebookNative": "",
+      "FacebookReward": "",
+      "ApplovinKey": "",
+      "ApplovinBanner": "",
+      "ApplovinInterstitial": "",
+      "ApplovinInterstitialSP": "",
+      "ApplovinNative": "",
+      "ApplovinReward": "",
+      "IronSourceKey": "",
+      "IronBanner": "",
+      "IronInterstitial": "",
+      "IronInterstitialSP": "",
+      "IronReward": "",
+      "PrivacyURL": "https://example.com/privacy",
+      "OnesignalID": "",
+      "WebURL": "",
+      "AppVersion": "1.0.0",
+      "AppAuthor": "Your Name",
+      "AppEmail": "developer@example.com",
+      "AppWebsite": "https://example.com",
+      "AdBlockCountries": ""
     },
-    "native": {
-      "enabled": false,
-      "network": "ADMOB",
-      "ad_unit_id": "ca-app-pub-3940256099942544/2247696110"
-    },
-    "interstitial": {
-      "enabled": false,
-      "network": "ADMOB",
-      "ad_unit_id": "ca-app-pub-3940256099942544/1033173712"
-    },
-    "rewarded": {
-      "enabled": false,
-      "network": "ADMOB",
-      "ad_unit_id": "ca-app-pub-3940256099942544/5224354917"
+    "PopAdSetting": {
+      "icon": "",
+      "preview": "",
+      "title": "",
+      "button_title": "",
+      "button_url": "",
+      "showBtnClose": true,
+      "showFullScreen": false
     }
   }
 }
