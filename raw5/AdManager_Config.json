@@ -1,3 +1,4 @@
+
 {
   "AppRedirect": {
     "status": false,
@@ -19,18 +20,24 @@
       "AdMobInterstitialSP": "",
       "AdMobNative": "ca-app-pub-3940256099942544/2247696110",
       "AdMobReward": "ca-app-pub-3940256099942544/5224354917",
+
+      "AppOpenEnabled": true,
+      "AppOpenAdUnitId": "ca-app-pub-3940256099942544/9257395921",
+
       "FacebookBanner": "",
       "FacebookInterstitial": "",
       "FacebookInterstitialSP": "",
       "FacebookNative": "",
       "FacebookReward": "",
+
       "ApplovinKey": "",
       "ApplovinBanner": "",
       "ApplovinInterstitial": "",
       "ApplovinInterstitialSP": "",
       "ApplovinNative": "",
       "ApplovinReward": "",
-      "PrivacyURL": "https://example.com/privacy",
+
+      "PrivacyURL": "https://sites.google.com/view/kzerodevap",
       "OnesignalID": "",
       "WebURL": "",
       "AppVersion": "1.0.0",
@@ -47,6 +54,28 @@
       "button_url": "",
       "showBtnClose": true,
       "showFullScreen": false
-    }
+    },
+    "PersonalApps": [
+      {
+        "id": "shafa_video",
+        "enabled": true,
+        "title": "SHAFA VIDEO",
+        "description": "Your video entertainment application.",
+        "icon": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
+        "preview": "https://YOUR-DOMAIN.com/shafa-preview.jpg",
+        "button_title": "Install",
+        "button_url": "https://demo-cinema-wave"
+      },
+      {
+        "id": "personal_app_2",
+        "enabled": true,
+        "title": "My Second App",
+        "description": "Your second application description.",
+        "icon": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-voice.png",
+        "preview": "https://YOUR-DOMAIN.com/app2-preview.jpg",
+        "button_title": "Open",
+        "button_url": "https://demo-voice-glow"
+      }
+    ]
   }
 }
