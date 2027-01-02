@@ -62,6 +62,65 @@
         "owner_type": "internal",
         "owner_id": "admin",
         "campaign_type": "app_promotion"
+      },
+      {
+        "id": "com_supercell_clashroyale",
+        "enabled": true,
+        "priority": 50,
+        "title": "Clash Royale",
+        "description": "Play Now !",
+        "icon": "https://play-lh.googleusercontent.com/rIvZQ_H3hfmexC8vurmLczLtMNBFtxCEdmb2NwkSPz2ZuJJ5nRPD0HbSJ7YTyFGdADQ=s180",
+        "preview": "https://play-lh.googleusercontent.com/3aKKWjPyFtqhRY3Uocx0s4gQ96-0mbJBQOE2WUlxK-gIZmkfXSGWAiPCjcN8YHypnls=w720-h310",
+        "button_title": "Open on Google Play",
+        "button_url": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale",
+        "packageName": "com.supercell.clashroyale",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/1uEDjifScv4ZnztIEqLbulwZS2TAPb98m2RE-k9CPNK2cPHPblbQmm-PG6rK31NU9cc=w720-h310",
+          "https://play-lh.googleusercontent.com/1El08973eev4zEfs1doK1__4iV6hoB0WPF1IjEL1Ul2hFUZDTuKqwjgfT_Wjbw0_Hg=w720-h310",
+          "https://play-lh.googleusercontent.com/XH57qG2waM-VwmCGBd-V8G6MwP78195G4yPJ7USyO1P5yTjFcbBSnyAMYVL2KOLC_A=w720-h310"
+        ],
+        "owner_type": "external",
+        "owner_id": "catalog_apps_promote",
+        "campaign_type": "app_promotion"
+      },
+      {
+        "id": "com_snapchat_android",
+        "enabled": true,
+        "priority": 50,
+        "title": "Snapchat",
+        "description": "share the moment with your friends",
+        "icon": "https://play-lh.googleusercontent.com/KxeSAjPTKliCErbivNiXrd6cTwfbqUJcbSRPe_IBVK_YmwckfMRS1VIHz-5cgT09yMo=s180",
+        "preview": "https://play-lh.googleusercontent.com/IuPVg4_aIUEYcKGSU0qr05QvWprOXaOEu_W2SGsEWEBC7jCQQ-OBOgWBqB3rR6xmDnU=w720-h310",
+        "button_title": "Open on Google Play",
+        "button_url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
+        "packageName": "com.snapchat.android",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/xKCYMMuIshGmxLVckXnGYsdorvBxF0oI58Yt82Vkj_cn3Dby52gdrt4Lmr7BTYiVww=w720-h310",
+          "https://play-lh.googleusercontent.com/3KtSEofVcRIQUWQnq814EYI7xo61uD6Cg1tvWdYTPUXweFMjv7HkA9b9FVmt3zYDkSau=w720-h310"
+        ],
+        "owner_type": "external",
+        "owner_id": "catalog_apps_promote",
+        "campaign_type": "app_promotion"
+      },
+      {
+        "id": "com_kiloo_subwaysurf",
+        "enabled": true,
+        "priority": 50,
+        "title": "Subway Surfers",
+        "description": "Help Jake, Tricky & Fresh escape from the grumpy",
+        "icon": "https://play-lh.googleusercontent.com/SbutsgLRDbQ6kGLzA_0sG8BtPx48ipXXNQQ2HJSFbKF0EysUIE1QM42HuYF5P6UYRfo=s180",
+        "preview": "https://play-lh.googleusercontent.com/i4h0nob9adP_bV7obHFJ0FSK2AwK2nGwSvml1Cudh0ni2U-Sb69wYuDzzCHFv6U3RX7T=w720-h310",
+        "button_title": "Open on Google Play",
+        "button_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
+        "packageName": "com.kiloo.subwaysurf",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/ykOPalbLQ5fwd2gvh-uRizHG1xeOvxLWDw7CtLm5P32l-ywf2dM2yGQU5FNKjjwEIBA=w720-h310",
+          "https://play-lh.googleusercontent.com/RJ3G6klnvHH5wKOXHWP4a-b6PM38ACfzfFCNzagFt0jAFDYbS2N2bHFGKBgV58bIaoI=w720-h310",
+          "https://play-lh.googleusercontent.com/nXE3w0mXOfmCR8_9_gRjREgaqZ1aLhF1XhQ-dk-UkWVMIVEl4_iYp4S_yKwhtzULJto=w720-h310"
+        ],
+        "owner_type": "external",
+        "owner_id": "catalog_apps_promote",
+        "campaign_type": "app_promotion"
       }
     ],
     "Adnexa": {
@@ -82,28 +141,40 @@
           "enabled": true,
           "mode": "ROTATE",
           "campaign_ids": [
-            "shafa_video"
+            "shafa_video",
+            "com_supercell_clashroyale",
+            "com_snapchat_android",
+            "com_kiloo_subwaysurf"
           ]
         },
         "native": {
           "enabled": true,
           "mode": "ROTATE",
           "campaign_ids": [
-            "shafa_video"
+            "shafa_video",
+            "com_supercell_clashroyale",
+            "com_snapchat_android",
+            "com_kiloo_subwaysurf"
           ]
         },
         "interstitial": {
           "enabled": true,
           "mode": "ROTATE",
           "campaign_ids": [
-            "shafa_video"
+            "shafa_video",
+            "com_supercell_clashroyale",
+            "com_snapchat_android",
+            "com_kiloo_subwaysurf"
           ]
         },
         "fullscreen": {
           "enabled": true,
           "mode": "ROTATE",
           "campaign_ids": [
-            "shafa_video"
+            "shafa_video",
+            "com_supercell_clashroyale",
+            "com_snapchat_android",
+            "com_kiloo_subwaysurf"
           ]
         }
       },
@@ -198,6 +269,164 @@
             },
             "on_limit_reached": "disable_campaign"
           }
+        },
+        {
+          "id": "com_supercell_clashroyale",
+          "enabled": true,
+          "priority": 50,
+          "type": "app_promotion",
+          "advertiser": "Clash Royale",
+          "title": "Clash Royale",
+          "description": "Play Now !",
+          "icon": "https://play-lh.googleusercontent.com/rIvZQ_H3hfmexC8vurmLczLtMNBFtxCEdmb2NwkSPz2ZuJJ5nRPD0HbSJ7YTyFGdADQ=s180",
+          "preview": "https://play-lh.googleusercontent.com/3aKKWjPyFtqhRY3Uocx0s4gQ96-0mbJBQOE2WUlxK-gIZmkfXSGWAiPCjcN8YHypnls=w720-h310",
+          "button_title": "Open on Google Play",
+          "button_url": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale",
+          "placements": [
+            "banner",
+            "native",
+            "interstitial",
+            "fullscreen",
+            "popup"
+          ],
+          "start_at": "",
+          "end_at": "",
+          "badge": "FEATURED",
+          "target": {
+            "min_app_version": "",
+            "max_app_version": ""
+          },
+          "delivery": "rotating",
+          "weight": 1,
+          "owner_type": "external",
+          "owner_id": "catalog_apps_promote",
+          "campaign_type": "app_promotion",
+          "packageName": "com.supercell.clashroyale",
+          "screenShot": [
+            "https://play-lh.googleusercontent.com/1uEDjifScv4ZnztIEqLbulwZS2TAPb98m2RE-k9CPNK2cPHPblbQmm-PG6rK31NU9cc=w720-h310",
+            "https://play-lh.googleusercontent.com/1El08973eev4zEfs1doK1__4iV6hoB0WPF1IjEL1Ul2hFUZDTuKqwjgfT_Wjbw0_Hg=w720-h310",
+            "https://play-lh.googleusercontent.com/XH57qG2waM-VwmCGBd-V8G6MwP78195G4yPJ7USyO1P5yTjFcbBSnyAMYVL2KOLC_A=w720-h310"
+          ],
+          "limits": {
+            "impressions": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "clicks": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "on_limit_reached": "disable_campaign"
+          }
+        },
+        {
+          "id": "com_snapchat_android",
+          "enabled": true,
+          "priority": 50,
+          "type": "app_promotion",
+          "advertiser": "Snapchat",
+          "title": "Snapchat",
+          "description": "share the moment with your friends",
+          "icon": "https://play-lh.googleusercontent.com/KxeSAjPTKliCErbivNiXrd6cTwfbqUJcbSRPe_IBVK_YmwckfMRS1VIHz-5cgT09yMo=s180",
+          "preview": "https://play-lh.googleusercontent.com/IuPVg4_aIUEYcKGSU0qr05QvWprOXaOEu_W2SGsEWEBC7jCQQ-OBOgWBqB3rR6xmDnU=w720-h310",
+          "button_title": "Open on Google Play",
+          "button_url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
+          "placements": [
+            "banner",
+            "native",
+            "interstitial",
+            "fullscreen",
+            "popup"
+          ],
+          "start_at": "",
+          "end_at": "",
+          "badge": "FEATURED",
+          "target": {
+            "min_app_version": "",
+            "max_app_version": ""
+          },
+          "delivery": "rotating",
+          "weight": 1,
+          "owner_type": "external",
+          "owner_id": "catalog_apps_promote",
+          "campaign_type": "app_promotion",
+          "packageName": "com.snapchat.android",
+          "screenShot": [
+            "https://play-lh.googleusercontent.com/xKCYMMuIshGmxLVckXnGYsdorvBxF0oI58Yt82Vkj_cn3Dby52gdrt4Lmr7BTYiVww=w720-h310",
+            "https://play-lh.googleusercontent.com/3KtSEofVcRIQUWQnq814EYI7xo61uD6Cg1tvWdYTPUXweFMjv7HkA9b9FVmt3zYDkSau=w720-h310"
+          ],
+          "limits": {
+            "impressions": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "clicks": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "on_limit_reached": "disable_campaign"
+          }
+        },
+        {
+          "id": "com_kiloo_subwaysurf",
+          "enabled": true,
+          "priority": 50,
+          "type": "app_promotion",
+          "advertiser": "Subway Surfers",
+          "title": "Subway Surfers",
+          "description": "Help Jake, Tricky & Fresh escape from the grumpy",
+          "icon": "https://play-lh.googleusercontent.com/SbutsgLRDbQ6kGLzA_0sG8BtPx48ipXXNQQ2HJSFbKF0EysUIE1QM42HuYF5P6UYRfo=s180",
+          "preview": "https://play-lh.googleusercontent.com/i4h0nob9adP_bV7obHFJ0FSK2AwK2nGwSvml1Cudh0ni2U-Sb69wYuDzzCHFv6U3RX7T=w720-h310",
+          "button_title": "Open on Google Play",
+          "button_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
+          "placements": [
+            "banner",
+            "native",
+            "interstitial",
+            "fullscreen",
+            "popup"
+          ],
+          "start_at": "",
+          "end_at": "",
+          "badge": "FEATURED",
+          "target": {
+            "min_app_version": "",
+            "max_app_version": ""
+          },
+          "delivery": "rotating",
+          "weight": 1,
+          "owner_type": "external",
+          "owner_id": "catalog_apps_promote",
+          "campaign_type": "app_promotion",
+          "packageName": "com.kiloo.subwaysurf",
+          "screenShot": [
+            "https://play-lh.googleusercontent.com/ykOPalbLQ5fwd2gvh-uRizHG1xeOvxLWDw7CtLm5P32l-ywf2dM2yGQU5FNKjjwEIBA=w720-h310",
+            "https://play-lh.googleusercontent.com/RJ3G6klnvHH5wKOXHWP4a-b6PM38ACfzfFCNzagFt0jAFDYbS2N2bHFGKBgV58bIaoI=w720-h310",
+            "https://play-lh.googleusercontent.com/nXE3w0mXOfmCR8_9_gRjREgaqZ1aLhF1XhQ-dk-UkWVMIVEl4_iYp4S_yKwhtzULJto=w720-h310"
+          ],
+          "limits": {
+            "impressions": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "clicks": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "on_limit_reached": "disable_campaign"
+          }
         }
       ],
       "display": {
@@ -239,7 +468,44 @@
         "separate_reporting": true,
         "legacy_personal_apps_owner_type": "internal"
       }
-    }
+    },
+    "AppsPromote": [
+      {
+        "name": "Clash Royale",
+        "packageName": "com.supercell.clashroyale",
+        "icon": "https://play-lh.googleusercontent.com/rIvZQ_H3hfmexC8vurmLczLtMNBFtxCEdmb2NwkSPz2ZuJJ5nRPD0HbSJ7YTyFGdADQ=s180",
+        "preview": "https://play-lh.googleusercontent.com/3aKKWjPyFtqhRY3Uocx0s4gQ96-0mbJBQOE2WUlxK-gIZmkfXSGWAiPCjcN8YHypnls=w720-h310",
+        "shortDescription": "Play Now !",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/1uEDjifScv4ZnztIEqLbulwZS2TAPb98m2RE-k9CPNK2cPHPblbQmm-PG6rK31NU9cc=w720-h310",
+          "https://play-lh.googleusercontent.com/1El08973eev4zEfs1doK1__4iV6hoB0WPF1IjEL1Ul2hFUZDTuKqwjgfT_Wjbw0_Hg=w720-h310",
+          "https://play-lh.googleusercontent.com/XH57qG2waM-VwmCGBd-V8G6MwP78195G4yPJ7USyO1P5yTjFcbBSnyAMYVL2KOLC_A=w720-h310"
+        ]
+      },
+      {
+        "name": "Snapchat",
+        "packageName": "com.snapchat.android",
+        "icon": "https://play-lh.googleusercontent.com/KxeSAjPTKliCErbivNiXrd6cTwfbqUJcbSRPe_IBVK_YmwckfMRS1VIHz-5cgT09yMo=s180",
+        "preview": "https://play-lh.googleusercontent.com/IuPVg4_aIUEYcKGSU0qr05QvWprOXaOEu_W2SGsEWEBC7jCQQ-OBOgWBqB3rR6xmDnU=w720-h310",
+        "shortDescription": "share the moment with your friends",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/xKCYMMuIshGmxLVckXnGYsdorvBxF0oI58Yt82Vkj_cn3Dby52gdrt4Lmr7BTYiVww=w720-h310",
+          "https://play-lh.googleusercontent.com/3KtSEofVcRIQUWQnq814EYI7xo61uD6Cg1tvWdYTPUXweFMjv7HkA9b9FVmt3zYDkSau=w720-h310"
+        ]
+      },
+      {
+        "name": "Subway Surfers",
+        "packageName": "com.kiloo.subwaysurf",
+        "icon": "https://play-lh.googleusercontent.com/SbutsgLRDbQ6kGLzA_0sG8BtPx48ipXXNQQ2HJSFbKF0EysUIE1QM42HuYF5P6UYRfo=s180",
+        "preview": "https://play-lh.googleusercontent.com/i4h0nob9adP_bV7obHFJ0FSK2AwK2nGwSvml1Cudh0ni2U-Sb69wYuDzzCHFv6U3RX7T=w720-h310",
+        "shortDescription": "Help Jake, Tricky & Fresh escape from the grumpy",
+        "screenShot": [
+          "https://play-lh.googleusercontent.com/ykOPalbLQ5fwd2gvh-uRizHG1xeOvxLWDw7CtLm5P32l-ywf2dM2yGQU5FNKjjwEIBA=w720-h310",
+          "https://play-lh.googleusercontent.com/RJ3G6klnvHH5wKOXHWP4a-b6PM38ACfzfFCNzagFt0jAFDYbS2N2bHFGKBgV58bIaoI=w720-h310",
+          "https://play-lh.googleusercontent.com/nXE3w0mXOfmCR8_9_gRjREgaqZ1aLhF1XhQ-dk-UkWVMIVEl4_iYp4S_yKwhtzULJto=w720-h310"
+        ]
+      }
+    ]
   },
   "HybridAds": {
     "enabled": true,
