@@ -206,32 +206,54 @@
       "banner": {
         "enabled": true,
         "primary": "admob",
-        "fallback": "adnexa"
+        "fallback": "facebook",
+        "fallback_chain": [
+          "facebook",
+          "applovin",
+          "adnexa"
+        ]
       },
       "native": {
         "enabled": true,
-        "primary": "adnexa",
-        "fallback": "admob"
+        "primary": "admob",
+        "fallback": "facebook",
+        "fallback_chain": [
+          "facebook",
+          "applovin",
+          "adnexa"
+        ]
       },
       "interstitial": {
         "enabled": true,
         "primary": "admob",
-        "fallback": "adnexa"
+        "fallback": "facebook",
+        "fallback_chain": [
+          "facebook",
+          "applovin",
+          "adnexa"
+        ]
       },
       "fullscreen": {
         "enabled": true,
-        "primary": "adnexa",
-        "fallback": "admob"
+        "primary": "admob",
+        "fallback": "facebook",
+        "fallback_chain": [
+          "facebook",
+          "applovin",
+          "adnexa"
+        ]
       },
       "rewarded": {
         "enabled": true,
         "primary": "admob",
-        "fallback": "none"
+        "fallback": "none",
+        "fallback_chain": []
       }
     },
     "notes": {
-      "fallback_behavior": "Adnexa fallback is selected when no eligible Adnexa campaign exists. Runtime network no-fill fallback requires adapter load-failure callbacks and is not assumed by this version.",
-      "rewarded": "AdMob only until Adnexa reward verification is implemented."
+      "fallback_behavior": "Intended ordered fallback: primary, then fallback_chain. Runtime advancement requires adapter failure callbacks; do not treat this config field alone as a completed fallback implementation.",
+      "rewarded": "AdMob only until third-party reward verification is implemented.",
+      "default_priority": "AdMob > Meta Audience Network > AppLovin > Adnexa. Set a placement primary to adnexa to prioritize Adnexa for that placement."
     }
   }
 }
