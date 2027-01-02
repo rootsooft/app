@@ -61,7 +61,7 @@
         "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow"
       }
     ],
-    "AdPromote": {
+    "Adnexa": {
       "enabled": true,
       "config_version": 3,
       "mode": "HYBRID",
@@ -78,22 +78,30 @@
         "banner": {
           "enabled": true,
           "mode": "ROTATE",
-          "campaign_ids": ["shafa_video"]
+          "campaign_ids": [
+            "shafa_video"
+          ]
         },
         "native": {
           "enabled": true,
           "mode": "ROTATE",
-          "campaign_ids": ["shafa_video"]
+          "campaign_ids": [
+            "shafa_video"
+          ]
         },
         "interstitial": {
           "enabled": true,
           "mode": "ROTATE",
-          "campaign_ids": ["shafa_video"]
+          "campaign_ids": [
+            "shafa_video"
+          ]
         },
         "fullscreen": {
           "enabled": true,
           "mode": "ROTATE",
-          "campaign_ids": ["shafa_video"]
+          "campaign_ids": [
+            "shafa_video"
+          ]
         }
       },
       "campaigns": [
@@ -109,7 +117,12 @@
           "preview": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
           "button_title": "Open on Google Play",
           "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow",
-          "placements": ["banner", "native", "interstitial", "fullscreen"],
+          "placements": [
+            "banner",
+            "native",
+            "interstitial",
+            "fullscreen"
+          ],
           "start_at": "",
           "end_at": "",
           "badge": "FEATURED",
@@ -132,7 +145,10 @@
           "preview": "",
           "button_title": "Learn more",
           "button_url": "",
-          "placements": ["banner", "native"],
+          "placements": [
+            "banner",
+            "native"
+          ],
           "start_at": "",
           "end_at": "",
           "badge": "SPONSORED",
