@@ -34,7 +34,7 @@
       "OnesignalID": "",
       "WebURL": "https://rootsooft.github.io/",
       "AppVersion": "1.0.0",
-      "AppAuthor": "KZeroSoft",
+      "AppAuthor": "KZeroDev",
       "AppEmail": "kzerodev@gmail.com",
       "AppWebsite": "https://rootsooft.github.io/",
       "AdBlockCountries": ""
@@ -58,7 +58,10 @@
         "icon": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
         "preview": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
         "button_title": "Open on Google Play",
-        "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow"
+        "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow",
+        "owner_type": "internal",
+        "owner_id": "admin",
+        "campaign_type": "app_promotion"
       }
     ],
     "Adnexa": {
@@ -69,9 +72,9 @@
       "selection": "WEIGHTED",
       "default_enabled": true,
       "global_frequency": {
-        "max_per_session": 5,
-        "max_per_campaign_per_session": 3,
-        "min_interval_seconds": 60,
+        "max_per_session": 0,
+        "max_per_campaign_per_session": 0,
+        "min_interval_seconds": 0,
         "avoid_consecutive_repeat": true
       },
       "placements": {
@@ -132,7 +135,25 @@
             "max_app_version": ""
           },
           "delivery": "rotating",
-          "weight": 1
+          "weight": 1,
+          "owner_type": "internal",
+          "owner_id": "admin",
+          "campaign_type": "app_promotion",
+          "limits": {
+            "impressions": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "clicks": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "on_limit_reached": "disable_campaign"
+          }
         },
         {
           "id": "external_advertiser_template",
@@ -158,7 +179,25 @@
             "max_app_version": ""
           },
           "delivery": "rotating",
-          "weight": 1
+          "weight": 1,
+          "owner_type": "external",
+          "owner_id": "client_template",
+          "campaign_type": "advertisement",
+          "limits": {
+            "impressions": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "clicks": {
+              "enabled": false,
+              "mode": "unlimited",
+              "max": 0,
+              "scope": "campaign"
+            },
+            "on_limit_reached": "disable_campaign"
+          }
         }
       ],
       "display": {
@@ -179,9 +218,9 @@
         "change_on": "load"
       },
       "frequency": {
-        "max_impressions_per_session": 5,
-        "max_interstitial_per_session": 2,
-        "min_interval_seconds": 60
+        "max_impressions_per_session": 0,
+        "max_interstitial_per_session": 0,
+        "min_interval_seconds": 0
       },
       "fallback": {
         "enabled": true,
@@ -193,6 +232,12 @@
         "clicks": true,
         "dismissals": true,
         "upload_to_server": false
+      },
+      "ownership": {
+        "internal_owner_type": "internal",
+        "external_owner_type": "external",
+        "separate_reporting": true,
+        "legacy_personal_apps_owner_type": "internal"
       }
     }
   },
@@ -201,7 +246,7 @@
     "mode": "HYBRID",
     "change_on": "LOAD",
     "selection": "PRIORITY",
-    "fallback_enabled": true,
+    "fallback_enabled": false,
     "placements": {
       "banner": {
         "enabled": true,
@@ -251,9 +296,16 @@
       }
     },
     "notes": {
-      "fallback_behavior": "Intended ordered fallback: primary, then fallback_chain. Runtime advancement requires adapter failure callbacks; do not treat this config field alone as a completed fallback implementation.",
-      "rewarded": "AdMob only until third-party reward verification is implemented.",
-      "default_priority": "AdMob > Meta Audience Network > AppLovin > Adnexa. Set a placement primary to adnexa to prioritize Adnexa for that placement."
-    }
+      "fallback_behavior": "Priority is configured; automatic runtime failover remains disabled until reliable adapter callbacks are implemented.",
+      "rewarded": "AdMob only.",
+      "default_priority": "AdMob > Meta Audience Network (facebook) > AppLovin > Adnexa.",
+      "ownership": "Adnexa campaigns use owner_type internal or external and separate reporting."
+    },
+    "default_priority_order": [
+      "admob",
+      "facebook",
+      "applovin",
+      "adnexa"
+    ]
   }
 }
