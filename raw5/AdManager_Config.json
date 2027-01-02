@@ -121,7 +121,8 @@
             "banner",
             "native",
             "interstitial",
-            "fullscreen"
+            "fullscreen",
+            "popup"
           ],
           "start_at": "",
           "end_at": "",
