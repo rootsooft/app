@@ -8,7 +8,7 @@
     "ShowAds": true,
     "BannerNetwork": "admob",
     "InterstitialNetwork": "admob",
-    "InterstitialSPNetwork": "",
+    "InterstitialSPNetwork": "admob",
     "NativeNetwork": "admob",
     "RewardNetwork": "admob",
     "AdInterval": 3,
@@ -16,11 +16,9 @@
     "AdPlacement": {
       "AdMobBanner": "ca-app-pub-3940256099942544/9214589741",
       "AdMobInterstitial": "ca-app-pub-3940256099942544/1033173712",
-      "AdMobInterstitialSP": "",
+      "AdMobInterstitialSP": "ca-app-pub-3940256099942544/1033173712",
       "AdMobNative": "ca-app-pub-3940256099942544/2247696110",
       "AdMobReward": "ca-app-pub-3940256099942544/5224354917",
-      "AppOpenEnabled": true,
-      "AppOpenAdUnitId": "ca-app-pub-3940256099942544/9257395921",
       "FacebookBanner": "",
       "FacebookInterstitial": "",
       "FacebookInterstitialSP": "",
@@ -37,7 +35,7 @@
       "WebURL": "https://rootsooft.github.io/",
       "AppVersion": "1.0.0",
       "AppAuthor": "KZeroDev",
-      "AppEmail": "",
+      "AppEmail": "kzerodev@gmail.com",
       "AppWebsite": "https://rootsooft.github.io/",
       "AdBlockCountries": ""
     },
@@ -54,23 +52,131 @@
       {
         "id": "shafa_video",
         "enabled": true,
+        "priority": 100,
         "title": "SHAFA VIDEO",
         "description": "Your video entertainment application.",
         "icon": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
         "preview": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
         "button_title": "Open on Google Play",
         "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow"
-      },
-      {
-        "id": "personal_app_2",
-        "enabled": false,
-        "title": "Second Personal App",
-        "description": "Enable this item and replace its image and destination URLs when the app is ready.",
-        "icon": "",
-        "preview": "",
-        "button_title": "Open",
-        "button_url": ""
       }
-    ]
+    ],
+    "AdPromote": {
+      "enabled": true,
+      "config_version": 3,
+      "mode": "HYBRID",
+      "change_on": "LOAD",
+      "selection": "WEIGHTED",
+      "default_enabled": true,
+      "global_frequency": {
+        "max_per_session": 5,
+        "max_per_campaign_per_session": 3,
+        "min_interval_seconds": 60,
+        "avoid_consecutive_repeat": true
+      },
+      "placements": {
+        "banner": {
+          "enabled": true,
+          "mode": "ROTATE",
+          "campaign_ids": ["shafa_video"]
+        },
+        "native": {
+          "enabled": true,
+          "mode": "ROTATE",
+          "campaign_ids": ["shafa_video"]
+        },
+        "interstitial": {
+          "enabled": true,
+          "mode": "ROTATE",
+          "campaign_ids": ["shafa_video"]
+        },
+        "fullscreen": {
+          "enabled": true,
+          "mode": "ROTATE",
+          "campaign_ids": ["shafa_video"]
+        }
+      },
+      "campaigns": [
+        {
+          "id": "shafa_video",
+          "enabled": true,
+          "priority": 100,
+          "type": "app_promotion",
+          "advertiser": "KZeroDev",
+          "title": "SHAFA VIDEO",
+          "description": "Your video entertainment application.",
+          "icon": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
+          "preview": "https://rootsooft.github.io/app/raw5/more-apps/demo-icons/demo-cinema.png",
+          "button_title": "Open on Google Play",
+          "button_url": "https://play.google.com/store/apps/details?id=com.kzerodev.shafashow",
+          "placements": ["banner", "native", "interstitial", "fullscreen"],
+          "start_at": "",
+          "end_at": "",
+          "badge": "FEATURED",
+          "target": {
+            "min_app_version": "",
+            "max_app_version": ""
+          },
+          "delivery": "rotating",
+          "weight": 1
+        },
+        {
+          "id": "external_advertiser_template",
+          "enabled": false,
+          "priority": 50,
+          "type": "advertiser",
+          "advertiser": "External advertiser",
+          "title": "Campaign title",
+          "description": "Campaign description",
+          "icon": "",
+          "preview": "",
+          "button_title": "Learn more",
+          "button_url": "",
+          "placements": ["banner", "native"],
+          "start_at": "",
+          "end_at": "",
+          "badge": "SPONSORED",
+          "target": {
+            "min_app_version": "",
+            "max_app_version": ""
+          },
+          "delivery": "rotating",
+          "weight": 1
+        }
+      ],
+      "display": {
+        "banner": true,
+        "native": true,
+        "interstitial": true,
+        "fullscreen": true,
+        "show_close_button": true,
+        "close_delay_seconds": 3,
+        "corner_radius": 16,
+        "image_fit": "centerCrop"
+      },
+      "rotation": {
+        "enabled": true,
+        "strategy": "weighted",
+        "interval_seconds": 30,
+        "shuffle": false,
+        "change_on": "load"
+      },
+      "frequency": {
+        "max_impressions_per_session": 5,
+        "max_interstitial_per_session": 2,
+        "min_interval_seconds": 60
+      },
+      "fallback": {
+        "enabled": true,
+        "use_pop_ad_setting": true,
+        "show_empty_state": false
+      },
+      "tracking": {
+        "impressions": true,
+        "clicks": true,
+        "dismissals": true,
+        "upload_to_server": false
+      }
+    }
   }
 }
